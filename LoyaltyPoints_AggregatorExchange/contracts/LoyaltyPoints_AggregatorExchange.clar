@@ -155,7 +155,6 @@
         (ok new-program-id)
     )
 )
-
 ;; Add authorized manager to a program
 (define-public (add-program-manager (program-id uint) (manager principal))
     (let
