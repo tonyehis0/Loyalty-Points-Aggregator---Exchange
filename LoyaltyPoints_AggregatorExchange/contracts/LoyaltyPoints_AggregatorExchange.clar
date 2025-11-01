@@ -46,7 +46,6 @@
     { program-id: uint, manager: principal }
     { authorized: bool }
 )
-
 ;; Trade Offers
 (define-map trade-offers
     { trade-id: uint }
