@@ -220,7 +220,6 @@
         (ok true)
     )
 )
-
 ;; Transfer points between users
 (define-public (transfer-points (program-id uint) (recipient principal) (amount uint))
     (let
