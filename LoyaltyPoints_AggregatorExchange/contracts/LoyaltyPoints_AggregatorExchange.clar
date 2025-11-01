@@ -246,7 +246,6 @@
         (ok true)
     )
 )
-
 ;; Create a trade offer
 (define-public (create-trade-offer 
     (from-program uint) 
