@@ -35,7 +35,6 @@
         created-at: uint
     }
 )
-
 ;; User Balances per Program
 (define-map user-balances
     { user: principal, program-id: uint }
