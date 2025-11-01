@@ -60,7 +60,6 @@
         completed-by: (optional principal)
     }
 )
-
 ;; User Statistics
 (define-map user-stats
     { user: principal }
