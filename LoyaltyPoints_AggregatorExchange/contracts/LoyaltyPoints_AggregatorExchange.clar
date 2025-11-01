@@ -128,7 +128,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new loyalty program
 (define-public (register-program (name (string-ascii 50)) (exchange-rate uint))
     (let
