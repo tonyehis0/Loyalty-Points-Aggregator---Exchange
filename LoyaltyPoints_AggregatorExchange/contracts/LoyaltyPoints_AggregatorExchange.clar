@@ -195,7 +195,6 @@
         (ok true)
     )
 )
-
 ;; Burn points (only program managers)
 (define-public (burn-points (program-id uint) (holder principal) (amount uint))
     (let
